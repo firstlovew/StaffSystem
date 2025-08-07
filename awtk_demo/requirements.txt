@@ -1,0 +1,14 @@
+# AWTK Python 项目依赖
+# 注意：AWTK需要系统级安装，不能通过pip安装
+
+# 开发工具
+pytest>=6.0.0
+black>=21.0.0
+flake8>=3.8.0
+
+# 打包工具
+pyinstaller>=4.0.0
+
+# 其他可能需要的包
+numpy>=1.19.0
+pillow>=8.0.0
